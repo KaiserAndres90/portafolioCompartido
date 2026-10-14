@@ -1,152 +1,589 @@
-    <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio profesional y hoja de vida ATS de Andrés Alfonso Rodríguez Rosero, Desarrollador Web Fullstack Junior e Ingeniero de Software en formación.">
+    <meta name="keywords" content="Desarrollador Web, Fullstack, Ingeniería de Software, React, Node.js, JavaScript, HTML, CSS, ATS, Portafolio, GitHub">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Fuente Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Estilos personalizados -->
     <link rel="stylesheet" href="style.css">
-    <title>Portafolio Profesional - Andrés Alfonso Rodríguez Rosero</title>
+    
+    <title>Andrés Alfonso Rodríguez Rosero | Desarrollador Web Fullstack</title>
 </head>
 <body>
 
-    <header>
-        <h1>Andrés Alfonso Rodríguez Rosero</h1>
-        <p><strong>Profesional en Psicología</strong> | Especialista en Seguridad Vial | Instructor de Conducción | Estudiante de Ingeniería de Software</p>
-        
-        <nav>
-            <ul>
-                <li><a href="#sobre-mi">Sobre Mí</a></li>
-                <li><a href="#habilidades">Habilidades</a></li>
-                <li><a href="#experiencia">Trayectoria y Proyectos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-code-slash me-2"></i>
+                <span>Andrés <span class="text-info">Rodríguez</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#perfil">Perfil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#educacion">Educación</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO / HEADER ===== -->
+    <header class="hero-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-4 text-center">
+                    <div class="foto-perfil-wrapper">
+                        <img src="./foto.jpg" alt="Foto de perfil de Andrés Alfonso Rodríguez Rosero" class="foto-perfil">
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <span class="badge bg-info text-dark mb-3">Disponible para proyectos</span>
+                    <h1 class="display-4 fw-bold mb-3">Andrés Alfonso <span class="text-info">Rodríguez Rosero</span></h1>
+                    <p class="lead mb-4">
+                        <i class="bi bi-code-square me-2 text-info"></i>
+                        Desarrollador Web Fullstack Junior | Ingeniería de Software
+                    </p>
+                    <p class="text-secondary mb-4">
+                        Apasionado por construir soluciones web modernas, eficientes y centradas en el usuario. Combinando mi formación en Ingeniería de Software con una sólida base en ciencias humanas para crear productos con impacto real.
+                    </p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <a href="#proyectos" class="btn btn-info text-dark fw-bold px-4">
+                            <i class="bi bi-folder2-open me-2"></i>Ver Proyectos
+                        </a>
+                        <a href="https://github.com/KaiserAndres90" target="_blank" class="btn btn-outline-light px-4">
+                            <i class="bi bi-github me-2"></i>GitHub
+                        </a>
+                    </div>
+                    <div class="d-flex flex-wrap gap-3 mt-4 text-secondary small">
+                        <span><i class="bi bi-geo-alt me-1 text-info"></i>Pasto, Nariño</span>
+                        <span><i class="bi bi-envelope me-1 text-info"></i>tc.andres90@gmail.com</span>
+                        <span><i class="bi bi-telephone me-1 text-info"></i>318 400 11 67</span>
+                    </div>
+                </div>
+            </div>
+        </div>
     </header>
 
-    <hr>
+    <!-- ===== PERFIL PROFESIONAL ===== -->
+    <section id="perfil" class="py-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-12">
+                    <h2 class="section-title">
+                        <i class="bi bi-person-badge text-info me-2"></i>Perfil Profesional
+                    </h2>
+                </div>
+            </div>
+            <div class="card border-secondary bg-dark">
+                <div class="card-body p-4">
+                    <p class="mb-0 text-secondary">
+                        Soy desarrollador web fullstack en formación, estudiante de Ingeniería de Software y actualmente cursando un Diplomado en Desarrollo Web Fullstack. Tengo experiencia construyendo aplicaciones web dinámicas utilizando tecnologías como JavaScript, React, Node.js y MongoDB, así como implementando APIs RESTful y gestionando bases de datos SQL y NoSQL. Mi formación previa en ciencias del comportamiento me ha permitido desarrollar una fuerte habilidad para comunicarme con equipos no técnicos, traducir requerimientos complejos en soluciones funcionales y mantener un enfoque centrado en el usuario, generando entregables claros y evitando reprocesos en el desarrollo de software.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <main>
+    <!-- ===== PROYECTOS ===== -->
+    <section id="proyectos" class="py-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-12">
+                    <h2 class="section-title">
+                        <i class="bi bi-folder2-open text-info me-2"></i>Proyectos
+                    </h2>
+                    <p class="text-secondary">Explora mis proyectos directamente en mi perfil de GitHub. Cada uno representa un paso en mi camino como desarrollador.</p>
+                </div>
+            </div>
 
-        <section id="sobre-mi">
-            <h2>Sobre Mí</h2>
-            <img src="./foto.jpg" alt="Foto de perfil profesional de Andrés Alfonso Rodríguez Rosero" width="150">
-            
-            <p>
-                Soy un profesional con más de <strong>10 años de experiencia</strong> en el campo educativo, social y clínico, ejerciendo como <strong>Psicólogo</strong>. Actualmente, me desempeño como <strong>profesional certificador</strong> en un centro de reconocimiento de conductores, donde aplico mis conocimientos en evaluación y seguridad vial. 
-            </p>
-            <p>
-                Complemento mi labor con mi pasión por la enseñanza, trabajando como <strong>instructor de técnicas de conducción</strong> para vehículos particulares y de servicio público en una reconocida escuela de conducción. 
-            </p>
-            <p>
-                Soy un apasionado por la tecnología y el mundo del software. Por ello, decidí emprender una <strong>segunda carrera en Ingeniería de Software</strong>, la cual curso actualmente en octavo semestre en la <strong>Corporación Universitaria Iberoamericana</strong>. Mi objetivo es fusionar mi experiencia en ciencias humanas con las herramientas tecnológicas para desarrollar soluciones innovadoras.
-            </p>
-        </section>
+            <!-- Filtros por categoría -->
+            <div class="d-flex flex-wrap gap-2 mb-4">
+                <button class="btn btn-sm btn-outline-info active" data-filter="all">
+                    <i class="bi bi-grid-3x3-gap me-1"></i>Todos
+                </button>
+                <button class="btn btn-sm btn-outline-info" data-filter="web">
+                    <i class="bi bi-globe me-1"></i>Web
+                </button>
+                <button class="btn btn-sm btn-outline-info" data-filter="typescript">
+                    <i class="bi bi-filetype-tsx me-1"></i>TypeScript
+                </button>
+                <button class="btn btn-sm btn-outline-info" data-filter="python">
+                    <i class="bi bi-filetype-py me-1"></i>Python
+                </button>
+                <button class="btn btn-sm btn-outline-info" data-filter="java">
+                    <i class="bi bi-cup-hot me-1"></i>Java
+                </button>
+                <button class="btn btn-sm btn-outline-info" data-filter="docs">
+                    <i class="bi bi-file-earmark-text me-1"></i>Docs
+                </button>
+            </div>
 
-        <hr>
+            <!-- Grid de proyectos -->
+            <div class="row g-4" id="grid-proyectos">
 
-        <section id="habilidades">
-            <h2>Habilidades y Competencias</h2>
-            
-            <h3>Área Psicosocial y Educativa</h3>
-            <ul>
-                <li><strong>Psicología Clínica y Educativa:</strong> Evaluación psicológica, intervención en crisis, orientación vocacional y familiar.</li>
-                <li><strong>Seguridad Vial:</strong> Certificación de conductores, evaluación de aptitudes psicofísicas, prevención de riesgos.</li>
-                <li><strong>Docencia y Formación:</strong> Instructor de conducción, diseño de planes de formación vial, pedagogía para adultos.</li>
-            </ul>
+                <!-- PROYECTOS WEB -->
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="web">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-globe2 fs-3 text-info"></i>
+                                <span class="badge bg-info-subtle text-info border border-info">HTML</span>
+                            </div>
+                            <h5 class="card-title">proyecto_web_LaUnion</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Página web desarrollada con HTML para el municipio de La Unión.</p>
+                            <a href="https://github.com/KaiserAndres90/proyecto_web_LaUnion" target="_blank" class="btn btn-sm btn-outline-info mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
 
-            <h3>Área Tecnológica (En Formación)</h3>
-            <ul>
-                <li><strong>Desarrollo Web:</strong> HTML5, CSS3, JavaScript (Fundamentos).</li>
-                <li><strong>Bases de Datos:</strong> Conocimientos en SQL y manejo de datos.</li>
-                <li><strong>Lógica de Programación:</strong> Resolución de problemas, estructura de datos y algoritmos básicos.</li>
-                <li><strong>Gestión de Proyectos:</strong> Metodologías ágiles, trabajo colaborativo.</li>
-            </ul>
-        </section>
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="web">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-people fs-3 text-info"></i>
+                                <span class="badge bg-info-subtle text-info border border-info">HTML</span>
+                            </div>
+                            <h5 class="card-title">Sistema de Gestión de Empleados</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Sistema web para la gestión y administración de empleados.</p>
+                            <a href="https://github.com/KaiserAndres90/Sistema-de-Gesti-n-de-Empleados" target="_blank" class="btn btn-sm btn-outline-info mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
 
-        <hr>
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="web">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-briefcase fs-3 text-info"></i>
+                                <span class="badge bg-info-subtle text-info border border-info">HTML</span>
+                            </div>
+                            <h5 class="card-title">Portafolio de Servicios</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Plantilla de portafolio profesional para ofrecer servicios.</p>
+                            <a href="https://github.com/KaiserAndres90/portafolio-de-servicios" target="_blank" class="btn btn-sm btn-outline-info mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
 
-        <section id="experiencia">
-            <h2>Trayectoria Profesional y Formación</h2>
-            <p>Un resumen de mi recorrido profesional, mi rol actual y mis proyectos académicos:</p>
-            
-            <table border="1">
-                <thead>
-                    <tr>
-                        <th>Período / Año</th>
-                        <th>Institución / Empresa</th>
-                        <th>Rol / Título</th>
-                        <th>Descripción Breve</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>2023</td>
-                        <td>Centro de Reconocimiento de Conductores Valorar SAS</td>
-                        <td>Profesional Certificador</td>
-                        <td>Toma de decision en relacion al certificado medico para expedicion, recategorizacion o refredacion de licencias de transtio.</td>
-                    </tr>
-                    <tr>
-                        <td>2023</td>
-                        <td>CEA CONDUCTORES LA UNION (Pasto - Nariño)</td>
-                        <td>Instructor de Conducción</td>
-                        <td>Intructor en tecnicas de conduccion.</td>
-                    </tr>
-                    <tr>
-                        <td>2023 - Presente</td>
-                        <td>Corporación Universitaria Iberoamericana</td>
-                        <td>Estudiante de Ingeniería de Software (8vo Semestre)</td>
-                        <td>Segunda carrera profesional. Profundización en desarrollo de software, arquitectura de sistemas y gestión de proyectos tecnológicos.</td>
-                    </tr>
-                    <tr>
-                        <td>2015 - 2018</td>
-                        <td>Instituciones Educativas y Sociales</td>
-                        <td>Psicólogo Educativo y Clínico</td>
-                        <td>Atención psicológica en contextos escolares y comunitarios, intervención en problemáticas de aprendizaje y salud mental.</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="web">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-ticket-perforated fs-3 text-info"></i>
+                                <span class="badge bg-info-subtle text-info border border-info">HTML</span>
+                            </div>
+                            <h5 class="card-title">Ticket Hull</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Sistema de gestión de tickets con interfaz en HTML.</p>
+                            <a href="https://github.com/KaiserAndres90/Ticket_hull" target="_blank" class="btn btn-sm btn-outline-info mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
 
-        <hr>
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="web">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-mortarboard fs-3 text-info"></i>
+                                <span class="badge bg-info-subtle text-info border border-info">HTML</span>
+                            </div>
+                            <h5 class="card-title">Proyectos Ibero</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Recopilación de proyectos académicos de la universidad.</p>
+                            <a href="https://github.com/KaiserAndres90/ProyectosIbero" target="_blank" class="btn btn-sm btn-outline-info mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
 
-        <section id="contacto">
-            <h2>Contacto</h2>
-            <p>¿Interesado en colaborar en proyectos de psicología, seguridad vial o desarrollo de software? ¡Escríbeme!</p>
-            
-            <form action="#" method="POST">
-                <p>
-                    <label for="nombre">Nombre Completo:</label><br>
-                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
-                </p>
-                
-                <p>
-                    <label for="correo">Correo Electrónico:</label><br>
-                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
-                </p>
-                
-                <p>
-                    <label for="mensaje">Mensaje o Propuesta:</label><br>
-                    <textarea id="mensaje" name="mensaje" rows="5" cols="40" placeholder="Escribe los detalles aquí..." required></textarea>
-                </p>
-                
-                <p>
-                    <button type="submit">Enviar Mensaje</button>
-                </p>
-            </form>
-        </section>
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="web">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-palette fs-3 text-info"></i>
+                                <span class="badge bg-info-subtle text-info border border-info">CSS</span>
+                            </div>
+                            <h5 class="card-title">Portafolio Compartido</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Portafolio colaborativo con estilos avanzados en CSS.</p>
+                            <a href="https://github.com/KaiserAndres90/portafolioCompartido" target="_blank" class="btn btn-sm btn-outline-info mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
 
-    </main>
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="web">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-cloud-arrow-down fs-3 text-info"></i>
+                                <span class="badge bg-info-subtle text-info border border-info">CSS</span>
+                            </div>
+                            <h5 class="card-title">Consumo API</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Taller de consumo de APIs con estilos CSS personalizados.</p>
+                            <a href="https://github.com/KaiserAndres90/tallerConsumoApi-andresRodriguez" target="_blank" class="btn btn-sm btn-outline-info mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
 
-    <hr>
+                <!-- PROYECTOS TYPESCRIPT -->
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="typescript">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-shield-shaded fs-3 text-primary"></i>
+                                <span class="badge bg-primary-subtle text-primary border border-primary">TypeScript</span>
+                            </div>
+                            <h5 class="card-title">Proyecto Lions</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Aplicación desarrollada en TypeScript con arquitectura moderna.</p>
+                            <a href="https://github.com/KaiserAndres90/proyecto-Lions" target="_blank" class="btn btn-sm btn-outline-primary mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
 
-  <footer>
-    <p>© 2026 Andrés Alfonso Rodríguez Rosero. Todos los derechos reservados.</p>
-    <p>
-        Conéctate conmigo: 
-        <a href="https://github.com/KaiserAndres90" target="_blank">GitHub</a> | 
-        <a href="https://x.com/AndyRoser90" target="_blank">X</a> | 
-        <a href="mailto:tc.andres90@gmail.com">gmail</a>
-    </p>
-</footer>
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="typescript">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-ticket-detailed fs-3 text-primary"></i>
+                                <span class="badge bg-primary-subtle text-primary border border-primary">TypeScript</span>
+                            </div>
+                            <h5 class="card-title">Gestión de Tickets</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Sistema de gestión de tickets con TypeScript.</p>
+                            <a href="https://github.com/KaiserAndres90/Gestion-de-tickets" target="_blank" class="btn btn-sm btn-outline-primary mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
 
-</body>
-</html> 
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="typescript">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-question-square fs-3 text-primary"></i>
+                                <span class="badge bg-primary-subtle text-primary border border-primary">TypeScript</span>
+                            </div>
+                            <h5 class="card-title">Generador de Cuestionarios</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Herramienta para generar cuestionarios dinámicos.</p>
+                            <a href="https://github.com/KaiserAndres90/Generadordecuestionarios" target="_blank" class="btn btn-sm btn-outline-primary mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROYECTOS PYTHON -->
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="python">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-train-front fs-3 text-success"></i>
+                                <span class="badge bg-success-subtle text-success border border-success">Python</span>
+                            </div>
+                            <h5 class="card-title">Transporte Pasto ML</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Modelo de machine learning aplicado al transporte público de Pasto.</p>
+                            <a href="https://github.com/KaiserAndres90/transporte-pasto-ml" target="_blank" class="btn btn-sm btn-outline-success mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="python">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-diagram-3 fs-3 text-success"></i>
+                                <span class="badge bg-success-subtle text-success border border-success">Python</span>
+                            </div>
+                            <h5 class="card-title">Mass Transit Unsupervised Learning</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Aprendizaje no supervisado aplicado al transporte masivo.</p>
+                            <a href="https://github.com/KaiserAndres90/mass-transit-unsupervised-learning" target="_blank" class="btn btn-sm btn-outline-success mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="python">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-graph-up-arrow fs-3 text-success"></i>
+                                <span class="badge bg-success-subtle text-success border border-success">Python</span>
+                            </div>
+                            <h5 class="card-title">Aprendizaje Supervisado</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Implementación de métodos de aprendizaje supervisado.</p>
+                            <a href="https://github.com/KaiserAndres90/M-todo-de-aprendizaje-supervisado" target="_blank" class="btn btn-sm btn-outline-success mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROYECTO JAVA -->
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="java">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-shield-lock fs-3 text-warning"></i>
+                                <span class="badge bg-warning-subtle text-warning border border-warning">Java</span>
+                                <span class="badge bg-danger-subtle text-danger border border-danger">Privado</span>
+                            </div>
+                            <h5 class="card-title">Sistema de Autenticación</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Sistema de autenticación desarrollado en Java.</p>
+                            <a href="https://github.com/KaiserAndres90?tab=repositories" target="_blank" class="btn btn-sm btn-outline-warning mt-3">
+                                <i class="bi bi-person me-1"></i>Ver Perfil
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROYECTOS DOCS -->
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="docs">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-file-earmark-code fs-3 text-secondary"></i>
+                                <span class="badge bg-secondary-subtle text-secondary border border-secondary">MDX</span>
+                            </div>
+                            <h5 class="card-title">Análisis y Diseño</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Documentación y análisis de diseño de software.</p>
+                            <a href="https://github.com/KaiserAndres90/ANALISISYDESE-O" target="_blank" class="btn btn-sm btn-outline-secondary mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="docs">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-book fs-3 text-secondary"></i>
+                                <span class="badge bg-secondary-subtle text-secondary border border-secondary">MDX</span>
+                            </div>
+                            <h5 class="card-title">Docs</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Documentación general del proyecto.</p>
+                            <a href="https://github.com/KaiserAndres90/docs" target="_blank" class="btn btn-sm btn-outline-secondary mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4 proyecto-item" data-categoria="docs">
+                    <div class="card h-100 border-secondary bg-dark project-card">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <i class="bi bi-clock-history fs-3 text-secondary"></i>
+                                <span class="badge bg-secondary-subtle text-secondary border border-secondary">MDX</span>
+                            </div>
+                            <h5 class="card-title">Refactorización Histo</h5>
+                            <p class="card-text text-secondary small flex-grow-1">Proceso de refactorización documentado.</p>
+                            <a href="https://github.com/KaiserAndres90/RefactorizacionHisto" target="_blank" class="btn btn-sm btn-outline-secondary mt-3">
+                                <i class="bi bi-github me-1"></i>Ver Repo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Botón general GitHub -->
+            <div class="text-center mt-5">
+                <a href="https://github.com/KaiserAndres90" target="_blank" class="btn btn-info text-dark fw-bold px-5 py-3">
+                    <i class="bi bi-github me-2"></i>Ver todos mis repositorios
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCACIÓN ===== -->
+    <section id="educacion" class="py-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-12">
+                    <h2 class="section-title">
+                        <i class="bi bi-mortarboard text-info me-2"></i>Educación
+                    </h2>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-secondary bg-dark">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-code-slash fs-2 text-info me-3"></i>
+                                <h5 class="card-title mb-0">Ingeniería de Software</h5>
+                            </div>
+                            <p class="text-secondary mb-2">Corporación Universitaria Iberoamericana</p>
+                            <span class="badge bg-info-subtle text-info border border-info">En curso - 8vo Semestre</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-secondary bg-dark">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-laptop fs-2 text-info me-3"></i>
+                                <h5 class="card-title mb-0">Diplomado Fullstack</h5>
+                            </div>
+                            <p class="text-secondary mb-2">[Nombre de la Institución]</p>
+                            <span class="badge bg-info-subtle text-info border border-info">En curso</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-secondary bg-dark">
+                        <div class="card-body">
+                            <div class="d-flex align-items-center mb-3">
+                                <i class="bi bi-brain fs-2 text-info me-3"></i>
+                                <h5 class="card-title mb-0">Psicología</h5>
+                            </div>
+                            <p class="text-secondary mb-2">Institución Universitaria CESMAG</p>
+                            <span class="badge bg-secondary-subtle text-secondary border border-secondary">2015</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HABILIDADES ===== -->
+    <section id="habilidades" class="py-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-12">
+                    <h2 class="section-title">
+                        <i class="bi bi-tools text-info me-2"></i>Habilidades
+                    </h2>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-7">
+                    <div class="card border-secondary bg-dark h-100">
+                        <div class="card-body">
+                            <h5 class="card-title mb-4">
+                                <i class="bi bi-cpu text-info me-2"></i>Habilidades Técnicas
+                            </h5>
+                            <div class="mb-3">
+                                <p class="text-secondary small mb-2 fw-bold">LENGUAJES</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge bg-warning-subtle text-warning border border-warning">JavaScript</span>
+                                    <span class="badge bg-primary-subtle text-primary border border-primary">TypeScript</span>
+                                    <span class="badge bg-success-subtle text-success border border-success">Python</span>
+                                    <span class="badge bg-danger-subtle text-danger border border-danger">Java</span>
+                                    <span class="badge bg-info-subtle text-info border border-info">HTML5</span>
+                                    <span class="badge bg-info-subtle text-info border border-info">CSS3</span>
+                                    <span class="badge bg-secondary-subtle text-secondary border border-secondary">SQL</span>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <p class="text-secondary small mb-2 fw-bold">FRAMEWORKS / LIBRERÍAS</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge bg-info-subtle text-info border border-info">React</span>
+                                    <span class="badge bg-success-subtle text-success border border-success">Node.js</span>
+                                    <span class="badge bg-success-subtle text-success border border-success">Express</span>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <p class="text-secondary small mb-2 fw-bold">BASES DE DATOS</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge bg-secondary-subtle text-secondary border border-secondary">MySQL</span>
+                                    <span class="badge bg-success-subtle text-success border border-success">MongoDB</span>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="text-secondary small mb-2 fw-bold">HERRAMIENTAS</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="badge bg-secondary-subtle text-secondary border border-secondary">Git</span>
+                                    <span class="badge bg-secondary-subtle text-secondary border border-secondary">GitHub</span>
+                                    <span class="badge bg-info-subtle text-info border border-info">VS Code</span>
+                                    <span class="badge bg-warning-subtle text-warning border border-warning">Postman</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="card border-secondary bg-dark h-100">
+                        <div class="card-body">
+                            <h5 class="card-title mb-4">
+                                <i class="bi bi-people text-info me-2"></i>Habilidades Blandas
+                            </h5>
+                            <ul class="list-unstyled mb-0">
+                                <li class="mb-2 text-secondary"><i class="bi bi-check-circle-fill text-info me-2"></i>Comunicación asertiva</li>
+                                <li class="mb-2 text-secondary"><i class="bi bi-check-circle-fill text-info me-2"></i>Trabajo en equipo</li>
+                                <li class="mb-2 text-secondary"><i class="bi bi-check-circle-fill text-info me-2"></i>Resolución de problemas</li>
+                                <li class="mb-2 text-secondary"><i class="bi bi-check-circle-fill text-info me-2"></i>Pensamiento analítico</li>
+                                <li class="mb-2 text-secondary"><i class="bi bi-check-circle-fill text-info me-2"></i>Adaptabilidad</li>
+                                <li class="mb-2 text-secondary"><i class="bi bi-check-circle-fill text-info me-2"></i>Empatía</li>
+                                <li class="mb-2 text-secondary"><i class="bi bi-check-circle-fill text-info me-2"></i>Gestión del tiempo</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== IDIOMAS ===== -->
+    <section id="idiomas" class="py-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-12">
+                    <h2 class="section-title">
+                        <i class="bi bi-translate text-info me-2"></i>Idiomas
+                    </h2>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card border-secondary bg-dark">
+                        <div class="card-body d-flex align-items-center">
+                            <i class="bi bi-flag-fill fs-2 text-info me-3"></i>
+                            <div>
+                                <h5 class="mb-1">Español</h5>
+                                <span class="badge bg-info-subtle text-info border border-info">Nativo</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card border-secondary bg-dark">
+                        <div class="card-body d-flex align-items-center">
+                            <i class="bi bi-globe-americas fs-2 text-info me-3"></i>
+                            <div>
+                                <h5 class="mb-1">Inglés</h5>
+                                <span class="badge bg-warning-subtle text
